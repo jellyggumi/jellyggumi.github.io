@@ -1,0 +1,46 @@
+name: IndexNow ping
+
+on:
+  push:
+    branches: [gh-pages]
+    paths:
+      - "_posts/**"
+      - "sitemap.xml"
+      - "b18d92b00b0f2a4cf59867d2f4ac3d31.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for legacy GitHub Pages rebuild and notify IndexNow
+        continue-on-error: true
+        run: |
+          sleep 90
+          HOST="jellyggumi.github.io"
+          SITEMAP_XML=$(curl -fsSL --max-time 15 "https://${HOST}/sitemap.xml" || true)
+          if [ -z "$SITEMAP_XML" ]; then
+            echo "Sitemap fetch skipped or empty."
+            exit 0
+          fi
+          PAYLOAD=$(python3 -c '
+          import json, re, sys
+          xml = sys.stdin.read()
+          locs = list(dict.fromkeys(re.findall(r"<loc>(https://jellyggumi\.github\.io/[^<]+)</loc>", xml)))
+          urls = [u for u in locs if "/journal/" in u][:10]
+          if not urls:
+              urls = ["https://jellyggumi.github.io/"]
+          print(json.dumps({
+              "host": "jellyggumi.github.io",
+              "key": "b18d92b00b0f2a4cf59867d2f4ac3d31",
+              "keyLocation": "https://jellyggumi.github.io/b18d92b00b0f2a4cf59867d2f4ac3d31.txt",
+              "urlList": urls
+          }))
+          ' <<< "$SITEMAP_XML")
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" \
+            -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "$PAYLOAD" || true

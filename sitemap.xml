@@ -5,12 +5,18 @@ layout: null
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
         xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    {% assign seen_post_urls = "|" %}
     {% for post in site.posts %}
     {% unless post.sitemap.exclude == true %}
+    {% assign post_loc = post.url | replace: ' ', '%20' %}
+    {% assign post_needle = "|" | append: post_loc | append: "|" %}
+    {% unless seen_post_urls contains post_needle %}
+    {% assign seen_post_urls = seen_post_urls | append: post_loc | append: "|" %}
     <url>
-        <loc>{{ site.url }}{{ post.url | replace: ' ', '%20' }}</loc>
+        <loc>{{ site.url }}{{ post_loc }}</loc>
         <lastmod>{{ post.lastmod | default: post.date | date_to_xmlschema }}</lastmod>
     </url>
+    {% endunless %}
     {% endunless %}
     {% endfor %}
     {% for page in site.pages %}

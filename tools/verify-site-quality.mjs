@@ -118,8 +118,14 @@ const withdrawnRoutes = new Set();
 for (const file of posts) {
   const stem = path.basename(file, '.md').replace(/^\d{4}-\d{2}-\d{2}-/, '');
   const { frontMatter } = splitDocument(fs.readFileSync(file, 'utf8'));
-  const routes = scalar(frontMatter, 'published') === 'false' ? withdrawnRoutes : postRoutes;
-  routes.add(`/journal/${stem}/`);
+  const route = `/journal/${stem}/`;
+  const isUnpublished = scalar(frontMatter, 'published') === 'false';
+  if (!isUnpublished) {
+    check(!postRoutes.has(route), `${path.relative(root, file)}: duplicate live /journal/:title/ route collision (${route})`);
+    postRoutes.add(route);
+  } else {
+    withdrawnRoutes.add(route);
+  }
 }
 const knownRoutes = new Set([
   '/', '/journal/', '/journal/guides/', '/journal/family-records/', '/journal/archive/', '/journal/category/', '/journal/tag/',
@@ -150,7 +156,11 @@ for (const file of posts) {
   check(duplicateKeys.length === 0, `${relative}: duplicate top-level front matter keys: ${duplicateKeys.join(', ')}`);
   const type = scalar(frontMatter, 'content_type');
   const published = scalar(frontMatter, 'published') !== 'false';
+  const baseName = path.basename(file);
   check(['guide', 'personal'].includes(type), `${relative}: invalid content_type ${type || '(missing)'}`);
+  if (baseName >= '2026-11-19') {
+    check(!(type === 'personal' && /^ai_assisted:[ \t]*true[ \t]*$/m.test(frontMatter)), `${relative}: automated ai_assisted posts must never use content_type: personal`);
+  }
   if (type === 'guide') guideCount += 1;
   if (type === 'personal') personalCount += 1;
   if (published && type === 'guide') liveGuideCount += 1;

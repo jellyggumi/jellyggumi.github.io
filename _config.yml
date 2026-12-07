@@ -74,6 +74,9 @@ destination:      	 ./_site
 port:             	 4000
 
 google_site_verification: mfV0-xbtMeYnOR_RUx43PwdtFtWH5HlaJ7xFxITxyRA
+naver_site_verification: ""
+bing_site_verification: ""
+indexnow_key: "b18d92b00b0f2a4cf59867d2f4ac3d31"
 
 # Google Analytics 4 measurement ID. Leave empty to take analytics off the site.
 # The ID was hard-coded in head.html twice — in the loader URL and in the
