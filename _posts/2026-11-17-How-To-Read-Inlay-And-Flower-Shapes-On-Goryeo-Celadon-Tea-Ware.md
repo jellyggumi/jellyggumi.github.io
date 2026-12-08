@@ -93,10 +93,10 @@ sources:
 
 <p>When you stand before a display case of Goryeo ceramics, look for these three diagnostic cues:</p>
 
-<p>1. **Examine the stand:** Check whether a cup rests on a raised pedestal collar. If the saucer has a central cylindrical tower, it is a formal jantak designed to hold boiling ceremonial tea.</p>
-
-<p>2. **Check the flower colors:** If a chrysanthemum blossom features white petals surrounded by a fine black ring, you are observing sanggam inlay—two distinct mineral slips carved into the clay before firing.</p>
-
-<p>3. **Trace the glaze pooling:** If a lotus petal has no color difference but appears in deep emerald relief, look closely at the depth of the carved groove where the liquid glaze gathered during reduction cooling.</p>
+<ol>
+<li><strong>Examine the stand:</strong> Check whether a cup rests on a raised pedestal collar. If the saucer has a central cylindrical tower, it is a formal jantak designed to hold boiling ceremonial tea.</li>
+<li><strong>Check the flower colors:</strong> If a chrysanthemum blossom features white petals surrounded by a fine black ring, you are observing sanggam inlay—two distinct mineral slips carved into the clay before firing.</li>
+<li><strong>Trace the glaze pooling:</strong> If a lotus petal has no color difference but appears in deep emerald relief, look closely at the depth of the carved groove where the liquid glaze gathered during reduction cooling.</li>
+</ol>
 
 <p>To see how Korean ceramics transitioned from the aristocratic celadon of Goryeo to the understated white porcelain of the Joseon dynasty, explore our visual guide on <a href="/journal/How-To-Read-Wishes-And-Shapes-On-Joseon-White-Porcelain/">How to Read Wishes and Shapes on Joseon White Porcelain</a>. You can also trace how ceramic naming conventions evolved across museum records in <a href="/journal/Korean-Celadon-Labels-Describe-Techniques-Not-Exclusive-Boxes/">Korean Celadon Labels Describe Techniques, Not Exclusive Boxes</a>.</p>

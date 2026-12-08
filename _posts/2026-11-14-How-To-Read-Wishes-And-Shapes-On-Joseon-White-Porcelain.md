@@ -90,7 +90,7 @@ sources:
   <figcaption>Jar with dragon design in underglaze cobalt blue, 1700s; royal emblem rendered in vivid blue pigment. Cleveland Museum of Art, Jar with Dragon Design, 1986.85; John L. Severance Fund; CC0; metadata stripped. Source: <a href="https://clevelandart.org/art/1986.85">https://clevelandart.org/art/1986.85</a>. License: <a href="https://creativecommons.org/publicdomain/zero/1.0/">https://creativecommons.org/publicdomain/zero/1.0/</a>.</figcaption>
 </figure>
 
-<p>As peace and economic prosperity returned in the 1700s, royal kilns (사옹원 분원, Saongwon Bunwon) in Gwangju, Gyeonggi Province, secured stable supplies of imported cobalt. Cleveland Museum of Art object 1986.85 is an 1700s Joseon porcelain jar painted in underglaze cobalt blue depicting a royal dragon pursuing a flaming jewel. The contrast between deep cobalt and luminous white porcelain represents the height of 18th-century royal workshop refinement.</p>
+<p>As peace and economic prosperity returned in the 1700s, royal kilns (사옹원 분원, Saongwon Bunwon) in Gwangju, Gyeonggi Province, secured stable supplies of imported cobalt. Cleveland Museum of Art object 1986.85 is a 1700s Joseon porcelain jar painted in underglaze cobalt blue depicting a royal dragon pursuing a flaming jewel. The contrast between deep cobalt and luminous white porcelain represents the height of 18th-century royal workshop refinement.</p>
 
 <h3>Late Joseon: molded relief and everyday wishes</h3>
 

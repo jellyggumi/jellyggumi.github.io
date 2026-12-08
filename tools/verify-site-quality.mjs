@@ -164,8 +164,11 @@ for (const file of posts) {
       check(!/explores authentic Korean cultural insights, modern lifestyle dynamics/i.test(frontMatter + '\n' + body), `${relative}: contains hardcoded template description signature`);
       check(!/Google Publisher Policies/i.test(body), `${relative}: contains redundant Google Publisher Policies MFA boilerplate`);
       check(!/`header_ai:/i.test(body), `${relative}: exposes raw header_ai YAML token in body`);
+      check(!/<(?:p|li)\b[^>]*>[^<]*\*\*[^<]*<\/(?:p|li)>/i.test(body), `${relative}: unrendered markdown ** inside HTML tag`);
     }
   }
+  const header = scalar(frontMatter, 'header-img');
+  const card = scalar(frontMatter, 'card-img');
   if (baseName >= '2026-12-01' && published && type === 'guide') {
     check(header.startsWith('img/editorial/') || card.startsWith('img/editorial/'), `${relative}: new guide posts >= 2026-12-01 must use img/editorial assets and fulfill the source-image contract`);
   }
@@ -182,8 +185,6 @@ for (const file of posts) {
   check(tags.length >= 1, `${relative}: no tags`);
   for (const tag of tags) check(tagValues.has(tag), `${relative}: tag has no stub: ${tag}`);
 
-  const header = scalar(frontMatter, 'header-img');
-  const card = scalar(frontMatter, 'card-img');
   check(Boolean(header), `${relative}: missing header-img`);
   for (const [label, asset] of [['header-img', header], ['card-img', card]]) {
     if (!asset) continue;
