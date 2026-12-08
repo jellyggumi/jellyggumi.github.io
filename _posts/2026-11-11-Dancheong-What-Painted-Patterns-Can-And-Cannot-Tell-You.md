@@ -2,7 +2,7 @@
 layout: "post"
 title: "Dancheong: What Painted Patterns Can—and Cannot—Tell You"
 subtitle: "Read the painted surface, then check the building record"
-description: "Dancheong protects and decorates Korean wooden buildings. Learn what its colors can suggest—and why a pattern alone cannot date a building or prove its original condition."
+description: "Dancheong protects and decorates Korean wooden buildings. Learn what its colors suggest and why patterns alone cannot date a structure."
 active: "journal"
 image:
   feature: ""
@@ -45,7 +45,6 @@ sources:
 ---
 <p>A painted beam can make a roof feel instantly recognizable: deep greens, red lines, a flash of blue, perhaps a flower turning around a timber joint. The tempting next step is to read the colors like a label. That is where a little restraint helps.</p>
 <p>Dancheong is multicolored decorative painting applied to traditional Korean wooden buildings. Dancheong (단청, decorative painting on traditional wooden architecture) does more than make a building colorful. The Korea Heritage Service says it can protect wood, cover imperfections, express status and function, and shape the atmosphere of religious or ceremonial spaces. Those are useful clues about why the painting is there. They are not, by themselves, a date stamp for one building.</p>
-<p><strong>Editorial method:</strong> AI assisted the research and drafting under an evidence-gated editorial process. No first-hand visit or per-post human editorial review is claimed.</p>
 <p>The cover is an AI-generated illustration of imagined painted timber, not a photograph or reconstruction of a particular historic structure. The photographs below are separate, attributed examples of painted surfaces; they do not document the age or repair history of the buildings shown.</p>
 <h3>First, read the job of the paint</h3>
 <p>The Korea Heritage Service describes dancheong as multicolored decorative painting applied to traditional Korean wooden buildings. The Korea Heritage Service says it can help protect wooden surfaces from weathering and insects, conceal imperfections, express a building’s status and function, and create an appropriate atmosphere for religious or ceremonial spaces.</p>

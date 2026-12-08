@@ -43,7 +43,6 @@ sources:
 
 <p>A stack of textured sheets can invite a wonderfully simple question: is this 한지 (hanji), Korean paper? The useful answer starts with another question: what can the evidence actually show?</p>
 <p>A photograph can show a surface. A collection label can name an object and its recorded material. A scientific study can identify material in what was examined, within the study's limits. Keeping those kinds of evidence apart makes a guide to paper more useful than a confident guess from a pretty picture.</p>
-<p><strong>Editorial method:</strong> AI assisted the research and drafting under an evidence-gated editorial process. No first-hand visit or per-post human editorial review is claimed.</p>
 <p>The cover is an AI-generated editorial still life, not a photograph of an historical object or evidence of a papermaking process.</p>
 <h3>Start with what the picture shows</h3>
 <p>The Commons description identifies the photograph below as hand-pressed papers in Insadong, Seoul. Appearance alone does not establish the fibre or exact technique of every sheet. Enjoy the folds and variation, but leave room for a label or a maker's explanation to answer a different question.</p>

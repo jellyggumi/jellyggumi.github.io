@@ -94,3 +94,5 @@ sources:
 <p>Very little rice cake, one shrinking balloon and a table still standing in the living room. We never once got the lid off the rice-cake box before the photographs began.</p>
 
 <p>Our one hundred days became two parties in two days. The rental made that possible: set it once, rotate the families, and let the same small table carry both celebrations.</p>
+
+<p>The next celebration we planned was already on the calendar in <a href="/journal/We-Booked-A-First-Birthday-Venue-At-Two-Months/">We Booked a First-Birthday Venue at Two Months</a>, and her first weekly outing followed in <a href="/journal/Inside-A-Korean-Department-Store-Baby-Class/">Inside a Korean Department-Store Baby Class</a>.</p>

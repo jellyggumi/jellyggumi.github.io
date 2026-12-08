@@ -42,8 +42,6 @@ sources:
 
 <p>Because bronze oxidizes into muted olive, brown or charcoal tones over eight centuries, visitors often pass by these pieces without realizing how tightly Goryeo metallurgy linked Buddhist ritual, court gift-giving and poetic craft. Reading three or four recurring visual details on museum labels and vessel surfaces brings an entire workshop tradition back into focus.</p>
 
-<p><strong>Editorial method:</strong> AI assisted the research and drafting under an evidence-gated editorial process. No first-hand visit or per-post human editorial review is claimed.</p>
-
 <p>The cover image is a programmatically rendered editorial illustration symbolizing Goryeo bronze mirrors and temple bells, not a photograph of a specific historical collection piece.</p>
 
 <h3>Listening to shape: the hollow sound tube on a Goryeo temple bell</h3>

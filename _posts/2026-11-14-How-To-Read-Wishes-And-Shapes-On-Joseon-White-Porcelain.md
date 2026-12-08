@@ -42,8 +42,6 @@ sources:
 
 <p>A museum label names an accession number, an estimated century, a medium and a decorative technique. Understanding those technical coordinates turns a casual gallery stroll into an engaging investigation of how Korean potters solved practical problems and expressed hopes across five centuries of the Joseon dynasty.</p>
 
-<p><strong>Editorial method:</strong> AI assisted the research and drafting under an evidence-gated editorial process. No first-hand visit or per-post human editorial review is claimed.</p>
-
 <p>The cover image is an AI-generated editorial still life symbolizing the restrained form of Joseon ceramics, not a photograph of a specific historical collection piece.</p>
 
 <h3>Before porcelain: the lively energy of Buncheong</h3>

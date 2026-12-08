@@ -15,6 +15,10 @@ reviewed: "2026-08-29"
 lastmod: "2026-08-30"
 ai_assisted: true
 content_type: personal
+ads: false
+robots: "noindex, follow"
+sitemap:
+  exclude: true
 sources:
   - label: "Original Korean diary – an autumn afternoon of jabu time"
     publisher: "banggujin Naver Blog"

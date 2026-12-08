@@ -114,3 +114,5 @@ sources:
 </ul>
 
 <p>Nothing about this day would qualify as efficient sightseeing. We ate in the hotel, waited through two naps, swam while it rained, visited one complex, skipped a museum and missed the show we had considered. Yet it is the day that best explained travelling with INa. The successful plan was not the one that survived unchanged. It was the one that could bend without making any of us feel that the day had failed.</p>
+
+<p>Before that first flight, getting her documents ready had its own story in <a href="/journal/The-Baby-Passport-Photo-I-Would-Not-Repeat/">The Baby Passport Photo I Would Not Repeat</a>, and back in Korea a gentler outing looked like <a href="/journal/Three-Hours-Of-Fire-Without-Sleeping-Outdoors/">Three Hours of Fire Without Sleeping Outdoors</a>.</p>

@@ -109,3 +109,5 @@ sources:
 <p>So I checked out having never had a private conversation with another mother in the building. For me that was an acceptable trade for a quiet, well-run eleven days. For anyone hoping to leave with a support network, it is the question I would ask first.</p>
 
 <p>Would I do it again? Yes. The short booking followed by an extension worked for our centre in 2024, but I would ask about the current cancellation and extension rules before trying the same tactic anywhere else.</p>
+
+<p>What came immediately after checking out is kept in <a href="/journal/The-Newborn-Month-I-Had-Already-Forgotten/">The Newborn Month I Had Already Forgotten</a> and <a href="/journal/We-Arrived-Late-And-She-Refused-To-Sleep/">We Arrived Late, and She Refused to Sleep</a>.</p>

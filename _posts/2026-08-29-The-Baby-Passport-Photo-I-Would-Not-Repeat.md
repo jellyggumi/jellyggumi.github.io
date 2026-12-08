@@ -85,3 +85,5 @@ sources:
 <p>If the background will not cooperate, that is the signal to pay a studio, not to reach for the editing tools. A passport photograph is a legal identity document, not a place to guess which edits might be accepted.</p>
 
 <p>I left the 2024 post up because I would rather show the correction than quietly delete the mistake. But if you came here looking for a shortcut, the honest answer is that the shortcut I took is the one the rules name. Read the ministry page first. It takes less time than the photographs do.</p>
+
+<p>That passport eventually took us to <a href="/journal/Singapore-Rain-With-A-Six-Month-Old/">Singapore Rain with a Six-Month-Old</a>, while closer to home we settled for <a href="/journal/Three-Hours-Of-Fire-Without-Sleeping-Outdoors/">Three Hours of Fire Without Sleeping Outdoors</a>.</p>

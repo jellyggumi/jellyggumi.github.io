@@ -16,6 +16,8 @@
 {%- endcomment -%}
 
 {%- assign AD_BREAK = '<!--post-ad-break-->' -%}
+{%- assign minimum_ad_words = site.google_ad_min_post_words | default: 800 -%}
+{%- assign post_words = page.content | strip_html | number_of_words -%}
 {%- assign ads_on = false -%}
 {%- unless page.robots contains 'noindex' -%}
   {%- if jekyll.environment == 'production'
@@ -25,6 +27,7 @@
     and site.google_ad_slots.post_in_article
     and page.ads != false
     and page.layout == 'post'
+    and post_words >= minimum_ad_words
   -%}
     {%- assign ads_on = true -%}
   {%- endif -%}

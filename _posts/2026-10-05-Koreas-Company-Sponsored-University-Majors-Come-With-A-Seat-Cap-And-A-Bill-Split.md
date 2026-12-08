@@ -2,7 +2,7 @@
 layout: "post"
 title: "Korea's Company-Sponsored University Majors Come With A Seat Cap And A Bill Split"
 subtitle: "A company can fund, help select and plan to hire a class of Korean students, and a ministry rulebook sets the limits"
-description: "How Korea's company-sponsored contract departments work: the 20% seat cap, the 50% cost rule, what the hiring promise says, and what protects students if a sponsor leaves."
+description: "How Korea's company-sponsored university contract departments work: the 20% seat cap, 50% cost split, hiring rules and student protections."
 active: "journal"
 image:
   feature: ""

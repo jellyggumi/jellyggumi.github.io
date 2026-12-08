@@ -2,7 +2,7 @@
 layout: "post"
 title: "In Korea, Seeing The Apartment Is Free And The Broker Fee Has A Ceiling"
 subtitle: "A trade group floated paid house tours; the ministry's flat answer explains how Korea's capped brokerage fees actually work"
-description: "Why Korean real estate agents cannot charge for showing a home: the capped, negotiable brokerage fee, the deposit-plus-rent formula, receipted expenses and the penalties."
+description: "Why Korean real estate agents cannot charge for home viewings: capped brokerage fees, the deposit-plus-rent formula, expenses and penalties."
 active: "journal"
 image:
   feature: ""

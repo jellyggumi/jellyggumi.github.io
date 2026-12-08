@@ -39,8 +39,6 @@ sources:
 
 <p>Drinking tea in aristocratic and monastic Goryeo was not a hurried daily routine; it was a refined ritual of state hospitality and spiritual meditation. Understanding how potters in Gangjin and Buan engineered two-piece cup stands, carved delicate lotus petals, and perfected the world's first inlaid slip techniques transforms museum viewing into an illuminating study of medieval craft.</p>
 
-<p><strong>Editorial method:</strong> AI assisted the research and drafting under an evidence-gated editorial process. No first-hand visit or per-post human editorial review is claimed.</p>
-
 <p>The cover image is an AI-generated editorial still life symbolizing the restrained elegance of Goryeo celadon tea ware, not a photograph of a specific historical collection piece.</p>
 
 <h3>The two-piece architecture of the Jantak cup stand</h3>
@@ -99,4 +97,4 @@ sources:
 <li><strong>Trace the glaze pooling:</strong> If a lotus petal has no color difference but appears in deep emerald relief, look closely at the depth of the carved groove where the liquid glaze gathered during reduction cooling.</li>
 </ol>
 
-<p>To see how Korean ceramics transitioned from the aristocratic celadon of Goryeo to the understated white porcelain of the Joseon dynasty, explore our visual guide on <a href="/journal/How-To-Read-Wishes-And-Shapes-On-Joseon-White-Porcelain/">How to Read Wishes and Shapes on Joseon White Porcelain</a>. You can also trace how ceramic naming conventions evolved across museum records in <a href="/journal/Korean-Celadon-Labels-Describe-Techniques-Not-Exclusive-Boxes/">Korean Celadon Labels Describe Techniques, Not Exclusive Boxes</a>.</p>
+<p>To compare how Goryeo metalworkers used shared silhouettes and silver-wire inlay in the same period, see <a href="/journal/How-To-Read-Goryeo-Bronze-Mirrors-Bells-And-Vessels/">How to Read Goryeo Bronze Mirrors, Bells, and Ritual Vessels</a>. To see how Korean ceramics transitioned from the aristocratic celadon of Goryeo to the understated white porcelain of the Joseon dynasty, explore our visual guide on <a href="/journal/How-To-Read-Wishes-And-Shapes-On-Joseon-White-Porcelain/">How to Read Wishes and Shapes on Joseon White Porcelain</a>. You can also trace how ceramic naming conventions evolved across museum records in <a href="/journal/Korean-Celadon-Labels-Describe-Techniques-Not-Exclusive-Boxes/">Korean Celadon Labels Describe Techniques, Not Exclusive Boxes</a>.</p>

@@ -2,7 +2,7 @@
 layout: "post"
 title: "Korea Publishes Two Peak Foliage Dates, Measured Two Different Ways"
 subtitle: "The weather service reads 80 percent of a whole mountain; the forest service reads 50 percent of each tree species"
-description: "Why Korea’s weather service and forest service announce different peak foliage dates, what the 20, 50 and 80 percent rules mean, and how to plan a trip around both."
+description: "Why Korea’s weather and forest agencies issue different peak foliage dates, what the 20, 50 and 80 percent rules mean, and how to plan around both."
 active: "journal"
 image:
   feature: ""

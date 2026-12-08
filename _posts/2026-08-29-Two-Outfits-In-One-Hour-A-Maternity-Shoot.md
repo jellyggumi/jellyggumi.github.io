@@ -94,3 +94,5 @@ sources:
 <p>The whole thing came to 95,000 won: 70,000 for the studio hour and 25,000 for the blow-dry.</p>
 
 <p>A self-service room is not a substitute for a photographer when you want direction, styling and a gown. We wanted something else: an hour alone, two tops, the files afterwards, and photographs that looked recognisably like us. That is what the 95,000 won bought.</p>
+
+<p>Around the same months of preparing for arrival, we also recorded our first trip to a baby fair in <a href="/journal/A-Pink-Carrier-And-The-High-Chair-We-Left/">A Pink Carrier and the High Chair We Left</a> and a second round of shopping in <a href="/journal/My-Mother-Ignored-My-Baby-Fair-List/">My Mother Ignored My Baby-Fair List</a>.</p>

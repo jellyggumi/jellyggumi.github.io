@@ -89,3 +89,5 @@ sources:
 <p>The recorded total was 353,100 won: 240,000 for the carrier, 73,500 for the bath set and 39,600 for the detergent. Those three figures add to the total exactly. I also bought maternity items, but I never recorded their cost and they are not included here. At the time I could not see the point of either the belly band or the nursing bras.</p>
 
 <p>I still count the day as a win because we came close to buying a high chair my husband had become attached to after one demonstration. He kept asking whether we needed it. We did not buy it. That is how my first baby fair ended: not with the list I should have made, but with the expensive thing we successfully left in the hall.</p>
+
+<p>Other small purchases that actually earned their keep turned up in <a href="/journal/The-Baby-Books-That-Required-Two-Adults-To-Sing/">The Baby Books That Required Two Adults to Sing</a> and <a href="/journal/The-Teether-I-Could-Put-Down-Without-A-Zip-Bag/">The Teether I Could Put Down Without a Zip Bag</a>.</p>

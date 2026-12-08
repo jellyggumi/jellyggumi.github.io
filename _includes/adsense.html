@@ -11,8 +11,10 @@
   A page marked noindex is never ad-eligible, even if its layout is `post`.
   Local previews remain entirely disconnected from AdSense.
 {%- endcomment -%}
+{%- assign minimum_ad_words = site.google_ad_min_post_words | default: 800 -%}
+{%- assign post_words = page.content | strip_html | number_of_words -%}
 {%- assign ads_page = false -%}
-{%- if page.layout == 'post' -%}
+{%- if page.layout == 'post' and post_words >= minimum_ad_words -%}
   {%- assign ads_page = true -%}
 {%- endif -%}
 {%- if page.robots contains 'noindex' or page.ads == false -%}

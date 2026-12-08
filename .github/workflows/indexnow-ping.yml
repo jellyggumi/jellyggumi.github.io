@@ -30,9 +30,10 @@ jobs:
           import json, re, sys
           xml = sys.stdin.read()
           locs = list(dict.fromkeys(re.findall(r"<loc>(https://jellyggumi\.github\.io/[^<]+)</loc>", xml)))
-          urls = [u for u in locs if "/journal/" in u][:10]
-          if not urls:
-              urls = ["https://jellyggumi.github.io/"]
+          urls = list(dict.fromkeys(
+              ["https://jellyggumi.github.io/", "https://jellyggumi.github.io/journal/guides/"]
+              + [u for u in locs if "/journal/" in u]
+          ))
           print(json.dumps({
               "host": "jellyggumi.github.io",
               "key": "b18d92b00b0f2a4cf59867d2f4ac3d31",

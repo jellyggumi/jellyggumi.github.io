@@ -2,7 +2,7 @@
 layout: "post"
 title: "Reading Korean Weather Forecasts, Warnings and Disaster Alerts"
 subtitle: "What 주의보 and 경보 actually mean, the exact thresholds behind them, and why the loudest text on the phone is not always about rain"
-description: "How Korea's weather warning system works: KMA's exact rainfall and feels-like heat thresholds, the three classes of emergency disaster texts, and where to read it all in English."
+description: "How Korea's weather alerts work: KMA rainfall and feels-like heat thresholds, the three emergency text levels, and where to read updates in English."
 active: "journal"
 image:
   feature: ""
@@ -87,3 +87,5 @@ sources:
 <p>Seasonality also shapes what the alerts mean in practice. The long summer rain arrives when a stationary front settles over the peninsula — forecasters now usually say 정체전선 (jeongche jeonseon, stationary front), while older KMA pages still use the classic name 장마전선 (jangma jeonseon); both refer to the same seasonal boundary. On the climatological average, the front sits over the central region from June 25 to July 26, over the southern provinces from June 23 to July 24, and over Jeju from June 19 to July 20. Rain outside that window, like a late-August soaking, comes from the same kind of front without the calendar's blessing.</p>
 
 <p>None of this replaces official instructions during an actual emergency; when a text says evacuate, the reading exercise is over. But for the ordinary loud Tuesday — the advisory banner, the full-volume jolt at dinner, the neighbour calmly finishing coffee — knowing which rung of the ladder just lit up is the difference between alarm and information. The sky over the peninsula has a paperwork trail, and it is surprisingly good reading.</p>
+
+<p>For seasonal calendars that often intersect with travel and weather planning, see how Korea measures autumn in <a href="/journal/Korea-Publishes-Two-Peak-Foliage-Dates-Measured-Two-Different-Ways/">the peak foliage forecast guide</a>, check how holiday schedules shift in <a href="/journal/Chuseok-Ends-On-A-Saturday-In-2026-And-Korea-Adds-No-Day-Back/">the Chuseok substitute-holiday guide</a>, or read <a href="/journal/Rural-Koreas-Food-Deserts-And-The-Trucks-That-Serve-Them/">the guide to rural food deserts and mobile markets</a> before planning countryside trips.</p>

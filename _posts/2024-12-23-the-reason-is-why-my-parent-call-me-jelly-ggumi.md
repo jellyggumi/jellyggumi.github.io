@@ -113,3 +113,5 @@ sources:
 <p>What do you think of my growth journey? Do you think my mom picked the perfect name for me? The legal name is on the family register, but the one used at home is still 젤리꾸미, and that is the one that will end up in the stories she gets told about herself.</p>
 
 <p>I'm going to be a dream come true for my parents. And someday, I'll be a dream for everyone who knows Jelly GGumi too.</p>
+
+<p>From there the family diary picks up with <a href="/journal/Two-Outfits-In-One-Hour-A-Maternity-Shoot/">our self-service maternity shoot</a> and <a href="/journal/Eleven-Days-In-A-Korean-Postpartum-Care-Centre/">eleven days in a Korean postpartum care centre</a>.</p>

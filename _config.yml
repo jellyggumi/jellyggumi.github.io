@@ -62,6 +62,7 @@ footer_nav:
   - EDITORIAL: "/editorial-policy/"
   - CONTACT: "/contact/"
   - PRIVACY: "/privacy/"
+  - TERMS: "/terms/"
   - RSS: "/feed.xml"
 
 # All translation keys
@@ -99,6 +100,7 @@ google_analytics:
 # them in the AdSense dashboard before acting; the values below only describe the
 # source-controlled manual placements.
 google_ad_client: ca-pub-6960738425944933
+google_ad_min_post_words: 800
 
 # Ad unit slot IDs, created in the AdSense dashboard under Ads > By ad unit.
 # Leave a slot empty to hide that placement without touching any template — an

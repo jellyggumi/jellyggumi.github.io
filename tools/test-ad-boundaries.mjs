@@ -16,8 +16,14 @@ const { Liquid } = dependency('liquidjs');
 const YAML = dependency('yaml');
 const root = process.cwd();
 const engine = new Liquid({ root: path.join(root, '_includes'), jekyllInclude: true });
+engine.registerFilter('relative_url', value => String(value || ''));
+engine.registerFilter('date_to_xmlschema', value => new Date(value).toISOString());
+engine.registerFilter('number_of_words', value => String(value || '').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length);
+engine.registerFilter('slugify', value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, '-'));
 const config = YAML.parse(fs.readFileSync(path.join(root, '_config.yml'), 'utf8'));
 const fixtureSite = { google_ad_client: 'test-publisher', google_ad_slots: { post_bottom: 'bottom', post_in_article: 'middle' } };
+const longBody = `<p>${'word '.repeat(850)}</p><!--post-ad-break--><p>After</p>`;
+const shortBody = '<p>Short post under 800 words.</p><!--post-ad-break--><p>After</p>';
 let cases = 0;
 const count = (value, re) => [...value.matchAll(re)].length;
 async function render(file, page, site = fixtureSite, environment = 'production', content = '<p>Before</p><!--post-ad-break--><p>After</p>') {
@@ -35,21 +41,22 @@ async function checkCase(name, page, expected, site = fixtureSite, environment =
 }
 const closed = { meta: 1, loader: 0, bottom: 0, middle: 0 };
 const open = { meta: 1, loader: 1, bottom: 1, middle: 1 };
-await checkCase('editorial post', { layout: 'post' }, open);
-await checkCase('explicit article opt-out', { layout: 'post', ads: false }, closed);
-await checkCase('noindex article', { layout: 'post', robots: 'noindex, follow', adsense: true }, closed);
+await checkCase('editorial post', { layout: 'post', content: longBody }, open);
+await checkCase('thin editorial post under 800 words', { layout: 'post', content: shortBody }, closed);
+await checkCase('explicit article opt-out', { layout: 'post', ads: false, content: longBody }, closed);
+await checkCase('noindex article', { layout: 'post', robots: 'noindex, follow', adsense: true, content: longBody }, closed);
 for (const layout of ['default', 'page', 'home', 'gallery', undefined]) {
   await checkCase(`navigation ${layout}`, { layout }, closed);
   await checkCase(`navigation cannot force ads ${layout}`, { layout, adsense: true }, closed);
 }
-await checkCase('development post', { layout: 'post' }, { meta: 0, loader: 0, bottom: 0, middle: 0 }, fixtureSite, 'development');
+await checkCase('development post', { layout: 'post', content: longBody }, { meta: 0, loader: 0, bottom: 0, middle: 0 }, fixtureSite, 'development');
 for (const client of ['', undefined]) {
-  await checkCase('missing publisher', { layout: 'post' }, { meta: 0, loader: 0, bottom: 0, middle: 0 }, { ...fixtureSite, google_ad_client: client });
+  await checkCase('missing publisher', { layout: 'post', content: longBody }, { meta: 0, loader: 0, bottom: 0, middle: 0 }, { ...fixtureSite, google_ad_client: client });
 }
-await checkCase('missing slots', { layout: 'post' }, { meta: 1, loader: 1, bottom: 0, middle: 0 }, { ...fixtureSite, google_ad_slots: {} });
-await checkCase('empty slots', { layout: 'post' }, { meta: 1, loader: 1, bottom: 0, middle: 0 }, { ...fixtureSite, google_ad_slots: { post_bottom: '', post_in_article: '' } });
+await checkCase('missing slots', { layout: 'post', content: longBody }, { meta: 1, loader: 1, bottom: 0, middle: 0 }, { ...fixtureSite, google_ad_slots: {} });
+await checkCase('empty slots', { layout: 'post', content: longBody }, { meta: 1, loader: 1, bottom: 0, middle: 0 }, { ...fixtureSite, google_ad_slots: { post_bottom: '', post_in_article: '' } });
 for (const content of ['<p>No marker</p>', '<p>A</p><!--post-ad-break--><p>B</p><!--post-ad-break--><p>C</p>']) {
-  assert.equal(count(await render('post-content.html', { layout: 'post' }, fixtureSite, 'production', content), /<ins\s/g), 0, 'invalid marker count must not insert ad');
+  assert.equal(count(await render('post-content.html', { layout: 'post', content: longBody }, fixtureSite, 'production', content), /<ins\s/g), 0, 'invalid marker count must not insert ad');
   cases += 1;
 }
 function parseFrontMatter(raw, relative, required = false) {
@@ -82,6 +89,14 @@ function walk(dir) {
     return entry.isDirectory() ? walk(full) : /\.(?:html|md)$/.test(entry.name) ? [full] : [];
   });
 }
+function extractBody(raw) {
+  const front = raw.match(/^\uFEFF?---[ \t]*\r?\n([\s\S]*?)^---[ \t]*\r?\n?/m);
+  return front && front.index === 0 ? raw.slice(front[0].length) : '';
+}
+function countPlainWords(html) {
+  return String(html || '').replace(/<[^>]*>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+}
+const minPostWords = Number(config.google_ad_min_post_words || 800);
 for (const file of walk(root)) {
   const raw = fs.readFileSync(file, 'utf8');
   const relative = path.relative(root, file);
@@ -89,8 +104,9 @@ for (const file of walk(root)) {
   const page = parseFrontMatter(raw, relative, article);
   if (!page) continue;
   if (!article) assert.notEqual(page.layout, 'post', `${path.relative(root, file)}: nonarticle must not adopt article layout`);
-  const eligible = article && page.ads !== false && !String(page.robots || '').includes('noindex');
-  await checkCase(path.relative(root, file), page, eligible ? open : closed, config);
+  const body = article ? extractBody(raw) : '';
+  const eligible = article && page.ads !== false && !String(page.robots || '').includes('noindex') && countPlainWords(body) >= minPostWords;
+  await checkCase(path.relative(root, file), { ...page, content: body }, eligible ? open : closed, config);
   documents += 1;
   if (page.correction_date || page.correction_note) {
     assert.match(String(page.correction_date || ''), /^\d{4}-\d{2}-\d{2}$/, 'correction date required');
@@ -103,10 +119,6 @@ assert.ok(documents >= 46, 'real article set must be exercised');
 console.log(`PASS: ${cases} rendered ad-boundary cases, including ${documents} real documents; correction metadata checked.`);
 
 // Exercise the real post layout: validating metadata alone cannot prove a notice is visible.
-engine.registerFilter('relative_url', value => String(value || ''));
-engine.registerFilter('date_to_xmlschema', value => new Date(value).toISOString());
-engine.registerFilter('number_of_words', value => String(value || '').split(/\s+/).length);
-engine.registerFilter('slugify', value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, '-'));
 const layout = fs.readFileSync(path.join(root, '_layouts/post.html'), 'utf8').replace(/^---\s*\n[\s\S]*?\n---\s*\n?/, '');
 const correctionPage = { layout: 'post', date: '2026-08-01', correction_date: '2026-09-07', correction_note: 'A scoped correction <not an HTML element>' };
 for (const [page, expected] of [[correctionPage, 1], [{ ...correctionPage, correction_date: undefined }, 0], [{ ...correctionPage, correction_note: undefined }, 0], [{ layout: 'post', date: '2026-08-01' }, 0]]) {

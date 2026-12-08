@@ -2,7 +2,7 @@
 layout: "post"
 title: "Why Korea's National Treasures Lost Their Numbers"
 subtitle: "Sungnyemun is no longer No. 1: the 2021 rule that removed heritage numbers, the 2024 rename, and how to read a plaque today"
-description: "How Korea's heritage labels work now: what Treasure and National Treasure mean, why the numbers were abolished in 2021, and how the 2024 reframing changed the signs."
+description: "How Korea's heritage labels work now: what Treasure and National Treasure mean, why numbers ended in 2021, and how 2024 reframing changed signs."
 active: "journal"
 image:
   feature: ""

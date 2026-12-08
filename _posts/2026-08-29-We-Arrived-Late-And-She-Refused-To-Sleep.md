@@ -80,3 +80,5 @@ sources:
 <p>I smiled in the waiting area as I listened. Two weeks into parenthood, the noise from older babies felt like a preview of a room we had not reached yet.</p>
 
 <p>That is where the original story ends: we arrived late, she ate instead of slept, two people patiently found the frames, and I listened to the next room while they worked.</p>
+
+<p>A later studio session went even less according to script in <a href="/journal/The-Stroller-Photograph-We-Did-Not-Plan/">The Stroller Photograph We Did Not Plan</a>, before we set up <a href="/journal/A-Hundred-Day-Celebration-We-Held-At-Home-Twice/">our hundred-day table at home</a>.</p>

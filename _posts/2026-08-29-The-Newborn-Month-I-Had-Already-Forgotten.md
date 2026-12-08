@@ -77,3 +77,5 @@ sources:
 <p>What the log preserves is the texture: that my husband's hands shook in the car, that we clung to the word <em>easy</em> like a life raft, that a rash could take over a week of our lives, that the first family photograph shows two exhausted people who were, on balance, happy.</p>
 
 <p>Monthly was the interval I could maintain. Daily would have collapsed quickly, and yearly would have been too late: I had already lost most of the texture within one hundred days. The imperfect entry exists, which is more than memory had managed on its own.</p>
+
+<p>For the story behind her nickname from the very start, see <a href="/journal/the-reason-is-why-my-parent-call-me-jelly-ggumi/">Why My Parents Call Me Jelly GGumi</a>, or jump ahead to <a href="/journal/The-Stroller-Photograph-We-Did-Not-Plan/">The Stroller Photograph We Did Not Plan</a>.</p>

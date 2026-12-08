@@ -2,7 +2,7 @@
 layout: "post"
 title: "Korea's Secondhand Boom Runs On Rules Many Sellers Never Read"
 subtitle: "Empty dessert wrappers for 50,000 won exposed the resale bans, the July 2026 identity rules and the dispute channels under the apps"
-description: "What you can and cannot legally resell on Korean secondhand apps: food and medicine bans, the supplements pilot, the July 2026 identity change, and where disputes get resolved."
+description: "What you can and cannot resell on Korean secondhand apps: food and medicine bans, the supplement pilot, July 2026 seller rules and dispute routes."
 active: "journal"
 image:
   feature: ""
