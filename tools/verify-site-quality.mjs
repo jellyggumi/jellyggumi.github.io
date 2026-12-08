@@ -160,6 +160,14 @@ for (const file of posts) {
   check(['guide', 'personal'].includes(type), `${relative}: invalid content_type ${type || '(missing)'}`);
   if (baseName >= '2026-11-19') {
     check(!(type === 'personal' && /^ai_assisted:[ \t]*true[ \t]*$/m.test(frontMatter)), `${relative}: automated ai_assisted posts must never use content_type: personal`);
+    if (published) {
+      check(!/explores authentic Korean cultural insights, modern lifestyle dynamics/i.test(frontMatter + '\n' + body), `${relative}: contains hardcoded template description signature`);
+      check(!/Google Publisher Policies/i.test(body), `${relative}: contains redundant Google Publisher Policies MFA boilerplate`);
+      check(!/`header_ai:/i.test(body), `${relative}: exposes raw header_ai YAML token in body`);
+    }
+  }
+  if (baseName >= '2026-12-01' && published && type === 'guide') {
+    check(header.startsWith('img/editorial/') || card.startsWith('img/editorial/'), `${relative}: new guide posts >= 2026-12-01 must use img/editorial assets and fulfill the source-image contract`);
   }
   if (type === 'guide') guideCount += 1;
   if (type === 'personal') personalCount += 1;
@@ -217,6 +225,10 @@ for (const file of posts) {
   for (const match of body.matchAll(/href=["'](\/journal\/[^"'#?]+\/?)["']/g)) {
     const href = match[1].endsWith('/') ? match[1] : `${match[1]}/`;
     if (published) check(knownRoutes.has(href) && !withdrawnRoutes.has(href), `${relative}: unresolved or withdrawn internal journal link ${match[1]}`);
+  }
+  for (const match of body.matchAll(/\]\((\/journal\/[^)#?\s]+\/?)\)/g)) {
+    const href = match[1].endsWith('/') ? match[1] : `${match[1]}/`;
+    if (published) check(knownRoutes.has(href) && !withdrawnRoutes.has(href), `${relative}: unresolved or withdrawn Markdown journal link ${match[1]}`);
   }
 
   // Legacy guides have no body images. Once a guide has an img/source/<slug>/
